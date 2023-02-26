@@ -11,6 +11,29 @@
 
 - **FFMPEG_TUNE=film** - This environment variable sets the tuning option for FFmpeg. The tuning option fine-tunes the compression process for specific types of video content. The available options include "film," "animation," "grain," "stillimage," "psnr," "ssim," "zerolatency", and "fastdecode."
 
+- **FFMPEG_QUALITY_PRESETS=...** - This environment variable sets the output targets when encoding a given video. By default, the presets are:  
+
+  | Width | Height | FPS | Bitrate (Mbps) |
+  |-------|--------|-----|----------------|
+  | 640   | 360    | 30  | 1              |
+  | 854   | 480    | 30  | 1.5            |
+  | 1280  | 720    | 30  | 5              |
+  | 1920  | 1090   | 30  | 8              |
+  | 1920  | 1080   | 60  | 12             |
+  | 2560  | 1440   | 30  | 16             |
+  | 2560  | 1440   | 60  | 24             |
+  | 3840  | 2160   | 30  | 45             |
+  | 3840  | 2160   | 60  | 68             |
+  | 7680  | 4320   | 30  | 160            |
+  | 7680  | 4320   | 60  | 240            |
+
+  These presets are derived from Youtube's recommended bitrate tables that can be found [here](https://support.google.com/youtube/answer/1722171?hl=en#zippy=%2Cbitrate). 
+
+  If you chose to provide a custom variable, it will completely overwrite the quality presets with whatever is specified in the new variable. Please also note the format must be 16:9. The format is: `{WIDTH}x{HEIGHT}-{FPS}@{BITRATE},{WIDTH}x{HEIGHT}-{FPS}@{BITRATE}, etc.`  
+
+  With the default presets being: `640x360-30@1,854x480-30@2.5,1280x720-30@5,1920x1080-30@8,1920x1080-60@12,2560x1440-30@16,2560x1440-60@24,3840x2160-30@45,3840x2160-60@68,7680x4320-30@160,7680x4320-60@240`  
+
+  Changing this variable will not retroactively convert previously uploaded clips but will affect clips uploaded after the change.
 # Database Configuration
 - **DB_HOST=postgres** - This environment variable sets the hostname used when connecting to the database server.
 
