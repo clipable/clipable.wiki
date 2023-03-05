@@ -59,3 +59,5 @@
 - **S3_SECRET=myminiokeythatishouldchange123** - This environment variable sets the secret key for the S3 storage provider.
 
 - **S3_ADDRESS=minio:9000** - This environment variable sets the URL for the S3 storage provider.
+
+- **S3_SECURE=false** - This environment variable sets whether SSL should be enforced when connecting to `S3_ADDRESS`
