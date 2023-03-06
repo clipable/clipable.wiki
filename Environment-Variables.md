@@ -1,7 +1,10 @@
 # Debug
-- **DEBUG=true** - This environment variable enables debug mode. In debug mode, the application provides additional information about the operation of the system. As well as disabling CSRF token enforcement and adding additional CORS leeway. Debug mode is useful for diagnosing issues or testing new configurations.
+- **DEBUG=true** - This environment variable enables debug mode. In debug mode, the application provides additional information about the operation of the system. As well as adding additional CORS leeway. Debug mode is useful for diagnosing issues or testing new configurations.
 # Server Configuration
 - **LISTENADDR=:8080** - This environment variable configures the IP address and port for the application to listen on.
+- **METRICSLISTENADDR=127.0.0.1:9991** - This environment variable configures the IP address and port for prometheus metrics to listen on.
+- **MAX_UPLOAD_SIZE=5gb** - This environment variable controls the maximum video size that can be uploaded.
+- **ALLOW_REGISTRATION=true** - This environment variable controls whether the front and backend should allow registration. 
 # FFmpeg Configuration
 - **FFMPEG_CONCURRENCY=1** - This environment variable sets the maximum number of concurrent FFmpeg processes that the application can run. By default, the value is set to 1.
 
