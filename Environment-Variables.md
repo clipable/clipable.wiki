@@ -51,7 +51,7 @@
 - **DB_IDHASHKEY=mydbidkeythatishouldchange123** - This environment variable sets the key for encrypting the database IDs. It should be noted that changing this value will break existing URL's and could cause conflicting IDs.
 
 # Security Configuration
-- **COOKIE_KEY=mycookiekey12345** - This environment variable sets the encryption key for cookies. The key must be 16, 24, or 32 bytes long (AES-128, AES-192, or AES-256).
+- **COOKIE_KEY=mycookiekey12345** - This environment variable sets the password used to derive the cookie encryption key.
 
 - **COOKIE_DOMAIN=localhost** - This environment variable sets the domain for cookies.
 
