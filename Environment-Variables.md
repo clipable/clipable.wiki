@@ -14,6 +14,8 @@
 
 - **FFMPEG_TUNE=film** - This environment variable sets the tuning option for FFmpeg. The tuning option fine-tunes the compression process for specific types of video content. The available options include "film," "animation," "grain," "stillimage," "psnr," "ssim," "zerolatency", and "fastdecode."
 
+- **FFMPEG_CODEC=libx264** - This environment variable configures the default ffmpeg codec used. By default this is libx264, but when using nvenc it should be h264_nvenc. There are more flags that also need to be changed when attempting to use a GPU, you can read more [here.](https://github.com/clipable/clipable/wiki/FFmpeg-GPU-Support)
+
 - **FFMPEG_QUALITY_PRESETS=...** - This environment variable sets the output targets when encoding a given video. By default, the presets are:  
 
   | Width | Height | FPS | Bitrate (Mbps) |
