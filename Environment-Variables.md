@@ -55,7 +55,7 @@
 # Security Configuration
 - **COOKIE_KEY=mycookiekey12345** - This environment variable sets the password used to derive the cookie encryption key.
 
-- **COOKIE_DOMAIN=localhost** - This environment variable sets the domain for cookies.
+- **COOKIE_DOMAIN=mydomain.com** - This environment variable sets the domain for cookies.
 
 - **S3_BUCKET=clips** - This environment variable sets the name of the S3 bucket where videos will be stored.
 
